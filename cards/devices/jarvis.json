@@ -1,7 +1,7 @@
 {
   "version": 1,
   "device": "jarvis",
-  "updatedAt": "2026-12-24T23:15:18.851Z",
+  "updatedAt": "2026-12-25T23:15:19.734Z",
   "daily": [
     {
       "agent": "all",
@@ -12746,9 +12746,9 @@
     },
     {
       "agent": "all",
-      "cacheCreationTokens": 492934,
-      "cacheReadTokens": 2884685,
-      "inputTokens": 1244846,
+      "cacheCreationTokens": 2930425,
+      "cacheReadTokens": 29673043,
+      "inputTokens": 4056462,
       "metadata": {
         "agents": [
           "antigravity",
@@ -12757,30 +12757,30 @@
       },
       "modelBreakdowns": [
         {
-          "cacheCreation1hTokens": 175265,
-          "cacheCreationTokens": 175265,
-          "cacheReadTokens": 2869079,
-          "cost": 2.4233158,
-          "inputTokens": 40,
+          "cacheCreation1hTokens": 2101778,
+          "cacheCreationTokens": 2101778,
+          "cacheReadTokens": 27557509,
+          "cost": 26.744657800000002,
+          "inputTokens": 358,
           "modelName": "claude-opus-5-6",
-          "outputTokens": 22361
+          "outputTokens": 220875
         },
         {
           "cacheCreationTokens": 0,
           "cacheReadTokens": 12517,
-          "cost": 1.9559217750000009,
-          "inputTokens": 1244792,
+          "cost": 6.227033775000006,
+          "inputTokens": 4055980,
           "modelName": "gemini-4-hydrogen",
-          "outputTokens": 9187
+          "outputTokens": 12037
         },
         {
-          "cacheCreation1hTokens": 267763,
-          "cacheCreationTokens": 267763,
-          "cacheReadTokens": 3089,
-          "cost": 1.2558889,
-          "inputTokens": 4,
+          "cacheCreation1hTokens": 362326,
+          "cacheCreationTokens": 362326,
+          "cacheReadTokens": 743304,
+          "cost": 1.7618703999999996,
+          "inputTokens": 48,
           "modelName": "claude-sonnet-5-5",
-          "outputTokens": 18452
+          "outputTokens": 23814
         },
         {
           "cacheCreation1hTokens": 49906,
@@ -12790,32 +12790,121 @@
           "inputTokens": 10,
           "modelName": "claude-haiku-4-5-20251001",
           "outputTokens": 24211
+        },
+        {
+          "cacheCreation1hTokens": 416415,
+          "cacheCreationTokens": 416415,
+          "cacheReadTokens": 1359713,
+          "cost": 0.09830922999999998,
+          "inputTokens": 66,
+          "modelName": "claude-haiku-5-5",
+          "outputTokens": 2845
         }
       ],
       "modelsUsed": [
         "claude-haiku-4-5-20251001",
+        "claude-haiku-5-5",
         "claude-opus-5-6",
         "claude-sonnet-5-5",
         "gemini-4-hydrogen"
       ],
-      "outputTokens": 74211,
+      "outputTokens": 283782,
       "period": "2026-12-25",
-      "totalCost": 5.856003475000001,
-      "totalTokens": 4699195
+      "totalCost": 35.052748205000015,
+      "totalTokens": 36950625
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 1540084,
+      "cacheReadTokens": 33792816,
+      "inputTokens": 1417357,
+      "metadata": {
+        "agents": [
+          "antigravity",
+          "claude"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreation1hTokens": 697503,
+          "cacheCreationTokens": 697503,
+          "cacheReadTokens": 28001393,
+          "cost": 26.9204065,
+          "inputTokens": 296,
+          "modelName": "claude-opus-4-8",
+          "outputTokens": 237728
+        },
+        {
+          "cacheCreation1hTokens": 437383,
+          "cacheCreationTokens": 437383,
+          "cacheReadTokens": 5716897,
+          "cost": 5.379331399999998,
+          "inputTokens": 92,
+          "modelName": "claude-opus-5-6",
+          "outputTokens": 36826
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 2.153205,
+          "inputTokens": 1416925,
+          "modelName": "gemini-4-hydrogen",
+          "outputTokens": 1477
+        },
+        {
+          "cacheCreation1hTokens": 220001,
+          "cacheCreationTokens": 220001,
+          "cacheReadTokens": 3089,
+          "cost": 1.0862109000000002,
+          "inputTokens": 4,
+          "modelName": "claude-sonnet-5-5",
+          "outputTokens": 20589
+        },
+        {
+          "cacheCreation1hTokens": 46807,
+          "cacheCreationTokens": 46807,
+          "cacheReadTokens": 0,
+          "cost": 0.221669,
+          "inputTokens": 10,
+          "modelName": "claude-haiku-4-5-20251001",
+          "outputTokens": 25609
+        },
+        {
+          "cacheCreation1hTokens": 0,
+          "cacheCreationTokens": 138390,
+          "cacheReadTokens": 71437,
+          "cost": 0.027877619999999995,
+          "inputTokens": 30,
+          "modelName": "claude-haiku-5-5",
+          "outputTokens": 19723
+        }
+      ],
+      "modelsUsed": [
+        "claude-haiku-4-5-20251001",
+        "claude-haiku-5-5",
+        "claude-opus-4-8",
+        "claude-opus-5-6",
+        "claude-sonnet-5-5",
+        "gemini-4-hydrogen"
+      ],
+      "outputTokens": 341952,
+      "period": "2026-12-26",
+      "totalCost": 35.78870041999997,
+      "totalTokens": 37094441
     }
   ],
   "totals": {
-    "totalTokens": 50936485850,
-    "inputTokens": 292196913,
-    "outputTokens": 203059657,
-    "cacheCreationTokens": 1097374350,
-    "cacheReadTokens": 49337592852,
-    "totalCost": 32154.109754170655
+    "totalTokens": 51005831721,
+    "inputTokens": 296425886,
+    "outputTokens": 203611180,
+    "cacheCreationTokens": 1101351925,
+    "cacheReadTokens": 49398174026,
+    "totalCost": 32219.09519932065
   },
   "tools": [
     [
       "Claude Code",
-      32096.084175880656
+      32161.069621030652
     ],
     [
       "Codex",
@@ -13344,10 +13433,17 @@
         },
         {
           "period": "2026-12-25",
-          "tokens": 1269015,
-          "calls": 100,
+          "tokens": 4087447,
+          "calls": 326,
           "cost": 0,
-          "unpriced": 1269015
+          "unpriced": 4087447
+        },
+        {
+          "period": "2026-12-26",
+          "tokens": 1420634,
+          "calls": 114,
+          "cost": 0,
+          "unpriced": 1420634
         }
       ]
     },
@@ -13903,10 +13999,17 @@
         },
         {
           "period": "2026-12-25",
-          "tokens": 1603169,
-          "calls": 96,
+          "tokens": 1703285,
+          "calls": 104,
           "cost": 0,
-          "unpriced": 1603169
+          "unpriced": 1703285
+        },
+        {
+          "period": "2026-12-26",
+          "tokens": 1897284,
+          "calls": 102,
+          "cost": 0,
+          "unpriced": 1897284
         }
       ]
     },
